@@ -23,7 +23,7 @@ Some basics:
 	- ngsflows.conf: all the basic reflib path shared by different
 - **sequence**: the later overrides former if parameter name matches
 	-  rpackage: conf folder
-	- ~/flowr/conf/<all_files_here>
+	- ~/flowr/conf/`my.conf`
 	- a full path to a con file, overrides all of the above
 
 ## creating flow_mat
@@ -39,7 +39,7 @@ Some basics:
 ## run(flowname, ...)
 > runs a specific (work) flow, searched using the supplied flowname.
 
-Once the flow_mat creation is stable, one can take this to production level. Here run() is used to automatically find the <flowname>_func.R, and also use <flowname>_def.txt as its accompanying flow_definition
+Once the flow_mat creation is stable, one can take this to production level. Here run() is used to automatically find the `flowname`_func.R, and also use `flowname`_def.txt as its accompanying flow_definition
 
 - For example if `flowname=aln_merge`
 - Check if this function already exists in the package ngsflows. 
