@@ -12,7 +12,9 @@ flow_parse_moab	(.*)
 - Quotes are removed when reading it
 - `flow_parse_torque` gets a value: `(.?)\\..*`
 - `flow_parse_moab` get a value: `(.*)`
-
 - Each time you edit the file, its good to test it using:
+
+```
 x="~/flowr/conf/flowr.conf"
 myopts = load_conf(x); myopts
+```
